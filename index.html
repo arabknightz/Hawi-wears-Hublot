@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RANDOM ART COLLECTIVE</title>
+    <style>
+        /* This is the CSS - The "Vibe" of your site */
+        body {
+            background-color: #0f0f0f;
+            color: #00ff41; /* Matrix/Terminal green for an experimental look */
+            font-family: 'Courier New', Courier, monospace;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.5;
+        }
+
+        header {
+            border-bottom: 2px solid #00ff41;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            margin: 0;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* The Grid for your Art */
+        .art-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .art-card {
+            border: 1px solid #333;
+            padding: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .art-card:hover {
+            border-color: #00ff41;
+            background-color: #1a1a1a;
+            transform: scale(1.02);
+        }
+
+        .art-placeholder {
+            width: 100%;
+            height: 200px;
+            background-color: #222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #444;
+            margin-bottom: 10px;
+        }
+
+        .status {
+            display: inline-block;
+            background: #00ff41;
+            color: #000;
+            padding: 2px 5px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #00ff41;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Random Art Collective</h1>
+        <nav>
+            <a href="#">ARCHIVE</a>
+            <a href="#">MANIFESTO</a>
+            <a href="#">SHOP [COMING SOON]</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <p>// EXPERIMENTAL PHASE 01: DIGITAL / PHYSICAL / APPAREL //</p>
+            <p>Welcome to the void. We are currently curating the first drop.</p>
+        </section>
+
+        <div class="art-grid">
+            <div class="art-card">
+                <div class="art-placeholder">IMAGE_01</div>
+                <span class="status">DIGITAL</span>
+                <h3>Glitch Series #01</h3>
+                <p>An exploration of corrupted memory.</p>
+            </div>
+
+            <div class="art-card">
+                <div class="art-placeholder">IMAGE_02</div>
+                <span class="status">PHYSICAL</span>
+                <h3>Oil on Static</h3>
+                <p>Hand-painted on discarded hardware.</p>
+            </div>
+
+            <div class="art-card">
+                <div class="art-placeholder">IMAGE_03</div>
+                <span class="status">APPAREL</span>
+                <h3>The "Void" Tee</h3>
+                <p>Heavyweight cotton for the end of the world.</p>
+            </div>
+        </div>
+    </main>
+</div>
+
+</body>
+</html>
